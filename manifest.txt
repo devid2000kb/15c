@@ -1,4 +1,4 @@
-adminupdate|602|modules/adminupdate.zip|AdminUpdate|35294
+adminupdate|603|modules/adminupdate.zip|AdminUpdate|35717
 zygisksu|304|modules/zygisksu.zip|NeoZygisk|2492767
 zygisk_nohello|54|modules/zygisk_nohello.zip|Nohello|554235
 playintegrityfix|190004|modules/playintegrityfix.zip|Play Integrity Fork|327389
